@@ -1,6 +1,6 @@
 # weather_app
 
-A new Flutter project.
+Vào Picture để xem ảnh Demo App
 
 ## Getting Started
 
